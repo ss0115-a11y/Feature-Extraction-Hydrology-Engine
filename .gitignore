@@ -1,0 +1,47 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large media / GIS files
+*.tif
+*.tiff
+*.ecw
+*.shp
+*.shx
+*.dbf
+*.prj
+*.las
+*.laz
+*.aux.xml
+*.gpkg
+
+# Model Weights
+*.pth
+*.pt
+*.onnx
+*.h5
+
+# Datasets and outputs
+dataset/
+output/
+outputs/
+final_outputs/
+predictions/
+mopr_hackathon/
+shp-file/
+*.zip
+*.tar
+*.tar.gz
+
+# Logs
+*.log
+crs_out.txt
+crs_report.txt
